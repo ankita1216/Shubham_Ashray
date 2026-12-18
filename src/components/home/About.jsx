@@ -5,7 +5,7 @@ import { SectionLabel } from '../common/SectionLabel';
 import { WaveLightToDark } from '../common/Dividers';
 import { projectCategories, developerMetrics } from '../../data/projectsData';
 import { DecorativeShape } from '../common/DecorativeShape';
-import developerLogo from '../../assets/images/footer-removebg-preview.webp';
+import developerLogo from '../../assets/images/subham-group-transparent.webp';
 
 export function About() {
   const [activeCategory, setActiveCategory] = useState(0);
@@ -171,11 +171,13 @@ export function About() {
               })}
             </div>
 
-            <img
-              src={developerLogo}
-              alt="Subham Group logo"
-              className="developer-profile-portfolio-logo"
-            />
+            <div className="developer-profile-logo-box">
+              <img
+                src={developerLogo}
+                alt="Subham Group logo"
+                className="developer-profile-portfolio-logo"
+              />
+            </div>
 
 
           </div>
@@ -196,19 +198,26 @@ export function About() {
             margin-bottom: 0 !important;
           }
 
+          .developer-profile-logo-box {
+            align-self: center;
+            max-width: 100%;
+            margin: -2px 0 8px;
+          }
+
           .developer-profile-portfolio-logo {
-            height: 88px;
+            height: 132px;
             width: auto;
             max-width: 100%;
             object-fit: contain;
             display: block;
-            margin: -2px 0 8px;
           }
 
           @media (max-width: 640px) {
-            .developer-profile-portfolio-logo {
-              height: 76px;
+            .developer-profile-logo-box {
               margin: 0 0 8px;
+            }
+            .developer-profile-portfolio-logo {
+              height: 116px;
             }
           }
 
